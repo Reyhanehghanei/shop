@@ -1,0 +1,55 @@
+/* ✅ اول باید دستورات Tailwind بیان */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌸 استایل‌های سفارشی تو */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #213547;
+  background-color: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* لینک‌ها */
+a {
+  font-weight: 500;
+  color: #ec4899; /* رنگ صورتی Tailwind */
+  text-decoration: none;
+}
+a:hover {
+  color: #db2777;
+}
+
+/* تیترها */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+/* دکمه‌ها */
+button {
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #ec4899;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background-color: #db2777;
+}
+button:focus {
+  outline: 3px solid #f472b6;
+  outline-offset: 2px;
+}
